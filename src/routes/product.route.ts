@@ -1,9 +1,9 @@
 import {Router} from "express"
-import getProduct from "../controllers/get.controller"
-import createProduct from "../controllers/post.controller"
+import {getProducts} from "../controllers/get.controller"
+import {createProduct} from "../controllers/post.controller"
 
 export const productRouter = Router()
 
-productRouter.get(`/products`, getProduct)
+productRouter.get(`/products`, getProducts)
 productRouter.post('/products' , createProduct)
 
